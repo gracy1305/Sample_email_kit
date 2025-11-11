@@ -7,8 +7,7 @@ Each template follows email-safe coding practices with inline CSS, table-based s
 - Product Launch Email
 - Event Invitation Email
 - Thank You / Follow-up Email
-
-These samples represent the kind of HTML/CSS work I do as part of my ongoing web and email development learning.  
+  
 They’re built without frameworks or builders — just clean, tested, portable code.
 
 📬 **Preview:**  
